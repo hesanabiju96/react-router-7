@@ -1,4 +1,5 @@
 import { Outlet, NavLink } from "react-router";
+import "./app.css";
 
 export function Root() {
   return (
